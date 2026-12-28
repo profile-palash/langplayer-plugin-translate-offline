@@ -1,0 +1,944 @@
+{
+  "defaultPairs": [
+    [
+      "en",
+      "bn"
+    ],
+    [
+      "bn",
+      "en"
+    ]
+  ],
+  "engine": {
+    "cp310-linux-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "ctranslate2",
+        "sha256": "1d6b2e3d687d9e07cce4e10ec903d8e6d2aa7272bebeffd5083054d8c710c524",
+        "size": 2298129,
+        "url": "https://files.pythonhosted.org/packages/43/29/1d725cc69c9545da663988c37e2bf9064a3c069ad07518b47a7b80b1a18b/ctranslate2-4.9.5-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "sentencepiece",
+        "sha256": "c798f0b327bac10dc95cdac77b9a197ab2bd7dd1e60ebd7586a12d918d4be711",
+        "size": 1322864,
+        "url": "https://files.pythonhosted.org/packages/90/d5/a69a8cc896e7de3fe2061b08c2f33e28656f243bed8af6a2df9f5d8c3124/sentencepiece-0.2.2-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "package": "numpy",
+        "sha256": "d209d8969599b27ad20994c8e41936ee0964e6da07478d6c35016bc386b66ad4",
+        "size": 14219016,
+        "url": "https://files.pythonhosted.org/packages/fc/a5/4beee6488160798683eed5bdb7eead455892c3b4e1f78d79d8d3f3b084ac/numpy-1.26.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp310-linux-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "fb900caafc57d3cac4996cad0f6bfd54f39a7c0c9d10b178da7f7115b1222eb1",
+        "size": 30662235,
+        "url": "https://files.pythonhosted.org/packages/34/61/69a9c589d74c12fb04275c21c928ba25f382eb5656001d280a7ef7846d3a/ctranslate2-4.9.5-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "44284adc6fbe9d5bdd480541431a3d93f674fa44736714d3ad4bcee8283ace7d",
+        "size": 1392757,
+        "url": "https://files.pythonhosted.org/packages/e4/79/dd1836df32971d4eb14ff5cb4a8b3fe4419adbeada8e81d09dc53c5c0ef0/sentencepiece-0.2.2-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "package": "numpy",
+        "sha256": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f",
+        "size": 18240889,
+        "url": "https://files.pythonhosted.org/packages/4b/d7/ecf66c1cd12dc28b4040b15ab4d17b773b87fa9d29ca16125de01adb36cd/numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp310-macos-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp310-cp310-macosx_11_0_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "73e5d0593cc478b1da19d27955cdab18c05ecafcfae2c4c20cc2329a21498937",
+        "size": 1806495,
+        "url": "https://files.pythonhosted.org/packages/01/9a/df6e38a8540d30f0623e5c26a7b944a7454f127054d2d0054ef27935e71e/ctranslate2-4.9.5-cp310-cp310-macosx_11_0_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp310-cp310-macosx_11_0_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "8f1f61592e7cabd45d49ce8cc0ef42ca655c091e037153754fb3fa59725b5914",
+        "size": 1345667,
+        "url": "https://files.pythonhosted.org/packages/1b/39/3d43a75dd5a22503ca5074d0d37707cabb2e4a71b4bc6e6c61be3643cc7a/sentencepiece-0.2.2-cp310-cp310-macosx_11_0_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp310-cp310-macosx_11_0_arm64.whl",
+        "package": "numpy",
+        "sha256": "2e4ee3380d6de9c9ec04745830fd9e2eccb3e6cf790d39d7b98ffd19b0dd754a",
+        "size": 13966411,
+        "url": "https://files.pythonhosted.org/packages/20/f7/b24208eba89f9d1b58c1668bc6c8c4fd472b20c45573cb767f59d49fb0f6/numpy-1.26.4-cp310-cp310-macosx_11_0_arm64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp310-macos-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp310-cp310-macosx_11_0_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "cb80b1d3bf2f9cd25c1e5cc0710bb2df94a0af543279fa30a641a0a3e8666c26",
+        "size": 12789869,
+        "url": "https://files.pythonhosted.org/packages/69/6e/f8c022bb355fa78dd7d513a052b45763f36f422cdf979796d2d48df7f2b7/ctranslate2-4.9.5-cp310-cp310-macosx_11_0_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp310-cp310-macosx_10_9_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "8b2db2056c97224e122054fd794543cde5d24b7cae28424f6e3eb79bbe08e42b",
+        "size": 1437502,
+        "url": "https://files.pythonhosted.org/packages/36/5a/2a1d84c87dc075d4f8cf1a2470a95399e59834e219ffb5f4285533e750d0/sentencepiece-0.2.2-cp310-cp310-macosx_10_9_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp310-cp310-macosx_10_9_x86_64.whl",
+        "package": "numpy",
+        "sha256": "9ff0f4f29c51e2803569d7a51c2304de5554655a60c5d776e35b4a41413830d0",
+        "size": 20631468,
+        "url": "https://files.pythonhosted.org/packages/a7/94/ace0fdea5241a27d13543ee117cbc65868e82213fb31a8eb7fe9ff23f313/numpy-1.26.4-cp310-cp310-macosx_10_9_x86_64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp310-windows-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp310-cp310-win_amd64.whl",
+        "package": "ctranslate2",
+        "sha256": "4eaa824c88bbd2b566d82f1824041dac40796e542c40efb84bcc3638786dfd2e",
+        "size": 24413103,
+        "url": "https://files.pythonhosted.org/packages/51/fa/019db3014e0d3bc0bcc7cb01c89256b462c6d508b2c3fccaf590c37fae71/ctranslate2-4.9.5-cp310-cp310-win_amd64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp310-cp310-win_amd64.whl",
+        "package": "sentencepiece",
+        "sha256": "1120e0791540615e650b2e9bea835bf38a7362455d8ab62dee7968219c2d79a0",
+        "size": 1245044,
+        "url": "https://files.pythonhosted.org/packages/26/83/c3547715c29b7e4c84a180a240267f7685dde6f9b981396f16b95405ec9d/sentencepiece-0.2.2-cp310-cp310-win_amd64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp310-cp310-win_amd64.whl",
+        "package": "numpy",
+        "sha256": "b97fe8060236edf3662adfc2c633f56a08ae30560c56310562cb4f95500022d5",
+        "size": 15808905,
+        "url": "https://files.pythonhosted.org/packages/19/77/538f202862b9183f54108557bfda67e17603fc560c384559e769321c9d92/numpy-1.26.4-cp310-cp310-win_amd64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp311-linux-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "ctranslate2",
+        "sha256": "4fa5b2589dccfef5bb8456b73beb0b14f812d479474e66cf6e5d6b413d95e0c9",
+        "size": 2299899,
+        "url": "https://files.pythonhosted.org/packages/6a/fd/0dab0efc8a656d4a0962108f67785e4dd0400955544bdd4592312aa81ece/ctranslate2-4.9.5-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "sentencepiece",
+        "sha256": "0e2aae42960392d6dcb9a72d8e1e65a97294c965071b43c7b3429a42f350250e",
+        "size": 1324282,
+        "url": "https://files.pythonhosted.org/packages/f3/3a/7839048997c7bc0c34c57526f539f835e20c7a57dc2a99f99579b11cdbef/sentencepiece-0.2.2-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "package": "numpy",
+        "sha256": "7ab55401287bfec946ced39700c053796e7cc0e3acbef09993a9ad2adba6ca6e",
+        "size": 14222994,
+        "url": "https://files.pythonhosted.org/packages/79/ae/7e5b85136806f9dadf4878bf73cf223fe5c2636818ba3ab1c585d0403164/numpy-1.26.4-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp311-linux-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "417746b4c7ccc3c86cbeb88fa323a870df1c659c7d7bc64d928f76aea6ed0527",
+        "size": 30665027,
+        "url": "https://files.pythonhosted.org/packages/8b/cd/33863ae2089fda52e5fe9d5cf3aa2527e6f24f165752ece0de64d1c2b155/ctranslate2-4.9.5-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "1416b92f2f010333786fe6306ed2631121d5ea492219b0841e967b6765e64107",
+        "size": 1394242,
+        "url": "https://files.pythonhosted.org/packages/06/5f/9117bf854aef817ad0d0ee9310eed0308a7e529e7eaf2e80ad9cd281ef82/sentencepiece-0.2.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "package": "numpy",
+        "sha256": "666dbfb6ec68962c033a450943ded891bed2d54e6755e35e5835d63f4f6931d5",
+        "size": 18252005,
+        "url": "https://files.pythonhosted.org/packages/3a/d0/edc009c27b406c4f9cbc79274d6e46d634d139075492ad055e3d68445925/numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp311-macos-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp311-cp311-macosx_11_0_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "ea07b6c57d7eab0d7139f356fd0f4b6c6b2e31fc51116a29353768c8a8f101a2",
+        "size": 1808536,
+        "url": "https://files.pythonhosted.org/packages/74/57/6c9b6915c47853b8c5d7725b55a2be8ea490b18c9e47bc3a0db7144901cb/ctranslate2-4.9.5-cp311-cp311-macosx_11_0_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp311-cp311-macosx_11_0_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "443ac618c7a2a1377cf5c82581fbb849591d14e656d5e5a3e4682d4e36a34e4e",
+        "size": 1346997,
+        "url": "https://files.pythonhosted.org/packages/2a/92/3a6ea4a2c6dd9e7062698a5a33534ca0e20844883338ae9c6b9c122c1a9f/sentencepiece-0.2.2-cp311-cp311-macosx_11_0_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp311-cp311-macosx_11_0_arm64.whl",
+        "package": "numpy",
+        "sha256": "edd8b5fe47dab091176d21bb6de568acdd906d1887a4584a15a9a96a1dca06ef",
+        "size": 13997127,
+        "url": "https://files.pythonhosted.org/packages/1a/2e/151484f49fd03944c4a3ad9c418ed193cfd02724e138ac8a9505d056c582/numpy-1.26.4-cp311-cp311-macosx_11_0_arm64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp311-macos-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp311-cp311-macosx_11_0_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "5ce1cd9be18af7249a5c536d3f1f2ec2c827bf6124caba3a7b1bb1a671c63e11",
+        "size": 12792185,
+        "url": "https://files.pythonhosted.org/packages/fc/30/01aa0a304cd3c0cdcf55ca929cfb1c6e74717d7743e43515041944a96020/ctranslate2-4.9.5-cp311-cp311-macosx_11_0_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp311-cp311-macosx_10_9_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "6dd76f3e5c8b2eb8a3a3efee787bbf5b9a66e52a048fe09cab85eca33fec6790",
+        "size": 1438545,
+        "url": "https://files.pythonhosted.org/packages/96/f2/1ee0ccb772d71e822f625d6cb5f0ea825835e877f28a9ef299a1291df19e/sentencepiece-0.2.2-cp311-cp311-macosx_10_9_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp311-cp311-macosx_10_9_x86_64.whl",
+        "package": "numpy",
+        "sha256": "4c66707fabe114439db9068ee468c26bbdf909cac0fb58686a42a24de1760c71",
+        "size": 20630554,
+        "url": "https://files.pythonhosted.org/packages/11/57/baae43d14fe163fa0e4c47f307b6b2511ab8d7d30177c491960504252053/numpy-1.26.4-cp311-cp311-macosx_10_9_x86_64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp311-windows-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp311-cp311-win_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "1a83d9b6dd2b45a6c6c63b6449554ea0b3063a8b2cb46e2b7b41886be6a475ca",
+        "size": 2514319,
+        "url": "https://files.pythonhosted.org/packages/0a/94/02eca795d5ca31eca8f6e790166e7e82c78ada7c531aaf9dab8d4f41c2f8/ctranslate2-4.9.5-cp311-cp311-win_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp311-cp311-win_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "252908153eeec06c3ca3a32077e64a49d572e3d89881475b4e0f02d99d9fcc7c",
+        "size": 1190702,
+        "url": "https://files.pythonhosted.org/packages/96/c9/5d781d4ef1124564a45c98b9ff25d531c10cdf568ec6314a2d1946f9251c/sentencepiece-0.2.2-cp311-cp311-win_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp311-cp311-win_arm64.whl",
+        "package": "numpy",
+        "sha256": "0cd00b7b36e35398fa2d16af7b907b65304ef8bb4817a550e06e5012929830fa",
+        "size": 10458555,
+        "url": "https://files.pythonhosted.org/packages/6d/a7/f99a41553d2da82a20a2f22e93c94f928e4490bb447c9ff3c4ff230581d3/numpy-2.3.5-cp311-cp311-win_arm64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp311-windows-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp311-cp311-win_amd64.whl",
+        "package": "ctranslate2",
+        "sha256": "264faccb1271ee5e3c353d0807fe465e6cc10b393c77d3b4dd18fd039dfa935f",
+        "size": 24414123,
+        "url": "https://files.pythonhosted.org/packages/f7/44/f311bc59a9becde064aae295e338ac3a815660275bc02e7003ab6f26e8bb/ctranslate2-4.9.5-cp311-cp311-win_amd64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp311-cp311-win_amd64.whl",
+        "package": "sentencepiece",
+        "sha256": "70d4ca6f4d06df7f0ccab6fe4f49c8a712c8c8b6847b4f0af9a0e1dbb0e0337e",
+        "size": 1246268,
+        "url": "https://files.pythonhosted.org/packages/ab/62/9e2569867e3dcff7ad6d89642a9615b9801b5cd698abe7df3b490361f66e/sentencepiece-0.2.2-cp311-cp311-win_amd64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp311-cp311-win_amd64.whl",
+        "package": "numpy",
+        "sha256": "cd25bcecc4974d09257ffcd1f098ee778f7834c3ad767fe5db785be9a4aa9cb2",
+        "size": 15811913,
+        "url": "https://files.pythonhosted.org/packages/3f/6b/5610004206cf7f8e7ad91c5a85a8c71b2f2f8051a0c0c4d5916b76d6cbb2/numpy-1.26.4-cp311-cp311-win_amd64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp312-linux-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "ctranslate2",
+        "sha256": "9227d7b2d0a151cab2d5d2cce37f1af81808d56633cdf2086a568965bb3476c4",
+        "size": 2302170,
+        "url": "https://files.pythonhosted.org/packages/6a/5b/3b172dfe654a23beb11d1233a20eaefb4327409dab2a37a4d78ce54cf1e4/ctranslate2-4.9.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "sentencepiece",
+        "sha256": "cbce24284f51f71d10a42b7b9c964dcb9048b28f1c8e5db40bcbcb6f428cba6a",
+        "size": 1325200,
+        "url": "https://files.pythonhosted.org/packages/19/90/cd798935668cff71d309d8ff10385844ecf216b1fe454f1993ed8bf2cb91/sentencepiece-0.2.2-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "package": "numpy",
+        "sha256": "9fad7dcb1aac3c7f0584a5a8133e3a43eeb2fe127f47e3632d43d677c66c102b",
+        "size": 13925109,
+        "url": "https://files.pythonhosted.org/packages/79/f8/97f10e6755e2a7d027ca783f63044d5b1bc1ae7acb12afe6a9b4286eac17/numpy-1.26.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp312-linux-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "4eb1a7495b500eb450e24221ca7b63dfc84a37c7591f325e548ea798e7d8f90c",
+        "size": 30676155,
+        "url": "https://files.pythonhosted.org/packages/dc/3d/e53966804a80eabbea9de95b4e2b374be798ee1150860d0c12e089446e1a/ctranslate2-4.9.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "c8a168b040bc61681293f79a949b5d911c8e25086f4260285b8d97ab5f1195da",
+        "size": 1397736,
+        "url": "https://files.pythonhosted.org/packages/b6/2d/37e3da037318a70066ded0d51bc2a7f35491ae6338dd993d5eb1503fc3b5/sentencepiece-0.2.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "package": "numpy",
+        "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed",
+        "size": 17950613,
+        "url": "https://files.pythonhosted.org/packages/0f/50/de23fde84e45f5c4fda2488c759b69990fd4512387a8632860f3ac9cd225/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp312-macos-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp312-cp312-macosx_11_0_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "24541fb4782c0f3f4dea5fcdaa6cbcac07a8968143685fd92adbe62fd297ee64",
+        "size": 1809001,
+        "url": "https://files.pythonhosted.org/packages/f1/89/7a4107980d3674140133caa561e27103c85cb396052543705963ef796559/ctranslate2-4.9.5-cp312-cp312-macosx_11_0_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp312-cp312-macosx_11_0_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "38111ed1f79268f399c505028023d5eaaf0ab4e5eafceb709468b0d3323e7838",
+        "size": 1347176,
+        "url": "https://files.pythonhosted.org/packages/bd/44/caa9cab5f261a019e2808bc5046152775dc57352ba9cbae7525e9e7a1ed4/sentencepiece-0.2.2-cp312-cp312-macosx_11_0_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp312-cp312-macosx_11_0_arm64.whl",
+        "package": "numpy",
+        "sha256": "03a8c78d01d9781b28a6989f6fa1bb2c4f2d51201cf99d3dd875df6fbd96b23b",
+        "size": 13685868,
+        "url": "https://files.pythonhosted.org/packages/75/5b/ca6c8bd14007e5ca171c7c03102d17b4f4e0ceb53957e8c44343a9546dcc/numpy-1.26.4-cp312-cp312-macosx_11_0_arm64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp312-macos-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp312-cp312-macosx_11_0_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "f3c6a838eae810603e73643458f3d6d8c1cecab1fda1c51003a8019f750b34a8",
+        "size": 12797497,
+        "url": "https://files.pythonhosted.org/packages/ec/70/a71d0b117c0d2fa0c3fbd8bffe3e8665d2d949d6a1bb5060db8c45f20308/ctranslate2-4.9.5-cp312-cp312-macosx_11_0_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp312-cp312-macosx_10_13_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "f7c06c751c19d923435a54bff4f7e66e728fad160e8da28254f133abc9725820",
+        "size": 1441553,
+        "url": "https://files.pythonhosted.org/packages/85/d1/912f14fd5eae168aba726ffb6a9a2dc1c71fe7676c53da6f5c442b886d4a/sentencepiece-0.2.2-cp312-cp312-macosx_10_13_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp312-cp312-macosx_10_9_x86_64.whl",
+        "package": "numpy",
+        "sha256": "b3ce300f3644fb06443ee2222c2201dd3a89ea6040541412b8fa189341847218",
+        "size": 20335901,
+        "url": "https://files.pythonhosted.org/packages/95/12/8f2020a8e8b8383ac0177dc9570aad031a3beb12e38847f7129bacd96228/numpy-1.26.4-cp312-cp312-macosx_10_9_x86_64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp312-windows-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp312-cp312-win_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "e9bb5eb009a5bc2e7ffef9a272230a73dc08715aaa4a063c15480e45ada72d01",
+        "size": 2515121,
+        "url": "https://files.pythonhosted.org/packages/97/9a/02f8ee08c69e1f9b38e850fbbee1eb6acb68afbf7aaf39345bcacdfde7c5/ctranslate2-4.9.5-cp312-cp312-win_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp312-cp312-win_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "76ff5814db72e7462dece042d7593cdf102b8ec82c2b1cc201a2add34ee3050d",
+        "size": 1187325,
+        "url": "https://files.pythonhosted.org/packages/e2/0a/70efbe861ca182d7d4b6e1a20f58e043400848fa9f2915229f082e221648/sentencepiece-0.2.2-cp312-cp312-win_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp312-cp312-win_arm64.whl",
+        "package": "numpy",
+        "sha256": "f28620fe26bee16243be2b7b874da327312240a7cdc38b769a697578d2100013",
+        "size": 10194667,
+        "url": "https://files.pythonhosted.org/packages/78/a6/aae5cc2ca78c45e64b9ef22f089141d661516856cf7c8a54ba434576900d/numpy-2.3.5-cp312-cp312-win_arm64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp312-windows-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp312-cp312-win_amd64.whl",
+        "package": "ctranslate2",
+        "sha256": "606b3b1cfe5a7ed4c67c1075f1d1ee64e7d0fb4827b290da855bd12941ceba30",
+        "size": 24416072,
+        "url": "https://files.pythonhosted.org/packages/43/41/6de68c7fa81a76d9807dd548d3fea8f62d42fe2158adbb3886e427ffd72a/ctranslate2-4.9.5-cp312-cp312-win_amd64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp312-cp312-win_amd64.whl",
+        "package": "sentencepiece",
+        "sha256": "7c6e7bf684dc12145bfa685d3060beaea55139134ba848289bee514ed42e7383",
+        "size": 1248030,
+        "url": "https://files.pythonhosted.org/packages/8d/11/753fca2e6b109be3ab7867abf357dfe48677fe726ae5a5363d0b54ca9450/sentencepiece-0.2.2-cp312-cp312-win_amd64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-1.26.4-cp312-cp312-win_amd64.whl",
+        "package": "numpy",
+        "sha256": "08beddf13648eb95f8d867350f6a018a4be2e5ad54c8d8caed89ebca558b2818",
+        "size": 15517754,
+        "url": "https://files.pythonhosted.org/packages/16/2e/86f24451c2d530c88daf997cb8d6ac622c1d40d19f5a031ed68a4b73a374/numpy-1.26.4-cp312-cp312-win_amd64.whl",
+        "version": "1.26.4"
+      }
+    ],
+    "cp313-linux-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "ctranslate2",
+        "sha256": "4b6d16159152585d6468143eebe422866bbcebc50ddd891c3af387f18b816532",
+        "size": 2303458,
+        "url": "https://files.pythonhosted.org/packages/cc/a8/1c6cbb77329ad055670a658c9dfa51a86ece59cc9508d9eb427619ffe73e/ctranslate2-4.9.5-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "sentencepiece",
+        "sha256": "8eed98514bffe5ecac37f493f91869c351fbb05629328bfdbc08502c6c094dc0",
+        "size": 1324980,
+        "url": "https://files.pythonhosted.org/packages/32/4f/31c1073314ad94466bca37d29581761d70110237ee3d46b0efece59a8c1e/sentencepiece-0.2.2-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "numpy",
+        "sha256": "9c75442b2209b8470d6d5d8b1c25714270686f14c749028d2199c54e29f20b4d",
+        "size": 14248902,
+        "url": "https://files.pythonhosted.org/packages/95/03/dc0723a013c7d7c19de5ef29e932c3081df1c14ba582b8b86b5de9db7f0f/numpy-2.3.5-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp313-linux-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "7188bb3fee9543912b04bcbd2c7bc09936d761c3a14560bd658f6f435b01a81d",
+        "size": 30676766,
+        "url": "https://files.pythonhosted.org/packages/a7/6c/863001af0b596adfa538a50fcf3adacb8c7967b3593ddf88afeffe082ea0/ctranslate2-4.9.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "64b656f025355cf8c51abe9fbe3848540756c6d7ca5e6791b1afa664bc24c7cb",
+        "size": 1397593,
+        "url": "https://files.pythonhosted.org/packages/59/b4/a0356fa04d6a14337a6e0e443556785a0422c53ec58baae6b9568120eb0f/sentencepiece-0.2.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "numpy",
+        "sha256": "11e06aa0af8c0f05104d56450d6093ee639e15f24ecf62d417329d06e522e017",
+        "size": 16597430,
+        "url": "https://files.pythonhosted.org/packages/f5/10/ca162f45a102738958dcec8023062dad0cbc17d1ab99d68c4e4a6c45fb2b/numpy-2.3.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp313-macos-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp313-cp313-macosx_11_0_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "4e57c07665b59ee9d7a70f37467663c8f0926565b18a7088f47c01eafd5aaa34",
+        "size": 1809129,
+        "url": "https://files.pythonhosted.org/packages/82/1d/81983d576c2aad62c7c319cd73e5ef4d2a9a13ed312e37cb61a79c8ff31e/ctranslate2-4.9.5-cp313-cp313-macosx_11_0_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp313-cp313-macosx_11_0_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "201a8e0f55501a76e08dbf2c54bc45f4642b379271e89c667d517bfbc2191f2a",
+        "size": 1347267,
+        "url": "https://files.pythonhosted.org/packages/34/db/f9ea1a6844b4fa5dfe2312095cd866a1f724cd0905054ab9d5991778ba50/sentencepiece-0.2.2-cp313-cp313-macosx_11_0_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp313-cp313-macosx_11_0_arm64.whl",
+        "package": "numpy",
+        "sha256": "aa5bc7c5d59d831d9773d1170acac7893ce3a5e130540605770ade83280e7188",
+        "size": 12254652,
+        "url": "https://files.pythonhosted.org/packages/79/fb/f505c95ceddd7027347b067689db71ca80bd5ecc926f913f1a23e65cf09b/numpy-2.3.5-cp313-cp313-macosx_11_0_arm64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp313-macos-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp313-cp313-macosx_11_0_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "cc701c6a9d1165b02bc2814a8260f3575c0ade437bba37e6296772852c6ab579",
+        "size": 12797438,
+        "url": "https://files.pythonhosted.org/packages/94/84/04ee43766c31a16f814d82faedbc2d408c22f418f350ab6b4f151152031f/ctranslate2-4.9.5-cp313-cp313-macosx_11_0_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp313-cp313-macosx_10_13_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "fd523c4992041faa5c2b3cde62253d11a96c30d73a34afe48a486e8e2254cd1c",
+        "size": 1441434,
+        "url": "https://files.pythonhosted.org/packages/ca/f3/72ebc4acb10a06bcf7503fbc6091c8f5db68300f6aac4356c09e6c76e0e1/sentencepiece-0.2.2-cp313-cp313-macosx_10_13_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp313-cp313-macosx_10_13_x86_64.whl",
+        "package": "numpy",
+        "sha256": "d0f23b44f57077c1ede8c5f26b30f706498b4862d3ff0a7298b8411dd2f043ff",
+        "size": 16728251,
+        "url": "https://files.pythonhosted.org/packages/db/69/9cde09f36da4b5a505341180a3f2e6fadc352fd4d2b7096ce9778db83f1a/numpy-2.3.5-cp313-cp313-macosx_10_13_x86_64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp313-windows-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp313-cp313-win_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "f1168f922a83b1ceb33f7e74b1c9bccb8d31f965e79c67e0729a5971f085a1cc",
+        "size": 2515052,
+        "url": "https://files.pythonhosted.org/packages/75/5d/c0613bb0dd70f22361ecc9db0fbaba031639060b45b4751cddf6868415aa/ctranslate2-4.9.5-cp313-cp313-win_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp313-cp313-win_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "b23fe17779834d3c27aaf2edac9486d04cca1a7deb8f5facda35150ac6263a91",
+        "size": 1187250,
+        "url": "https://files.pythonhosted.org/packages/17/ee/2bb594da6fd95e32f29057f1aa7fa996701b8980090923c2d8711fdc0a24/sentencepiece-0.2.2-cp313-cp313-win_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp313-cp313-win_arm64.whl",
+        "package": "numpy",
+        "sha256": "0472f11f6ec23a74a906a00b48a4dcf3849209696dff7c189714511268d103ae",
+        "size": 10194710,
+        "url": "https://files.pythonhosted.org/packages/8f/88/3f41e13a44ebd4034ee17baa384acac29ba6a4fcc2aca95f6f08ca0447d1/numpy-2.3.5-cp313-cp313-win_arm64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp313-windows-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp313-cp313-win_amd64.whl",
+        "package": "ctranslate2",
+        "sha256": "d0afb4e99871a7561d4ac2e8014b7641987f73a79c2c5a3455327f05ccf4ef42",
+        "size": 24416126,
+        "url": "https://files.pythonhosted.org/packages/47/fd/f380317a25375cbf461efd4ca766c34c73a338547280858463779735da52/ctranslate2-4.9.5-cp313-cp313-win_amd64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp313-cp313-win_amd64.whl",
+        "package": "sentencepiece",
+        "sha256": "74f0ee601047c0c12a783088b51be4e6214a62ecd9e02278c477433cd16e0ed9",
+        "size": 1247987,
+        "url": "https://files.pythonhosted.org/packages/09/fa/d2d6369257fd2f0de616b1c7110b73fab409ef61b14f1b9e0010ed325914/sentencepiece-0.2.2-cp313-cp313-win_amd64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp313-cp313-win_amd64.whl",
+        "package": "numpy",
+        "sha256": "00dc4e846108a382c5869e77c6ed514394bdeb3403461d25a829711041217d5b",
+        "size": 12779090,
+        "url": "https://files.pythonhosted.org/packages/0c/88/e2eaa6cffb115b85ed7c7c87775cb8bcf0816816bc98ca8dbfa2ee33fe6e/numpy-2.3.5-cp313-cp313-win_amd64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp314-linux-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "ctranslate2",
+        "sha256": "884bdd3416079584f1ba9b94ace4016d5b0d5627a1ca9adc50c0c6dcd57ac234",
+        "size": 2306404,
+        "url": "https://files.pythonhosted.org/packages/43/06/e883620ca6c04b14579464ac3b142e85534c31314ed8243e69afa0959303/ctranslate2-4.9.5-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "sentencepiece",
+        "sha256": "1402d8ee36f0d851cea8eee4dbb85fea14643b7503cf4d00d102eec0fe3ca719",
+        "size": 1325463,
+        "url": "https://files.pythonhosted.org/packages/10/ca/1b6c251321901cbf8a2d2e48b8b70eb82a449011b766af52a228d0a90b6b/sentencepiece-0.2.2-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "package": "numpy",
+        "sha256": "727fd05b57df37dc0bcf1a27767a3d9a78cbbc92822445f32cc3436ba797337b",
+        "size": 14262696,
+        "url": "https://files.pythonhosted.org/packages/5e/a6/9ca0eecc489640615642a6cbc0ca9e10df70df38c4d43f5a928ff18d8827/numpy-2.3.5-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp314-linux-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "2640e70e1999e0e15d8565f34e597c19533c2ebe29cef8da503058d548702caf",
+        "size": 30678103,
+        "url": "https://files.pythonhosted.org/packages/c6/92/0bc846ceaafc9e15df67ae0ada65cbb58ef8d1497a6d2de5105f09f3cf2e/ctranslate2-4.9.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "8d44b20234905ff022b7d535f79d1f823ad7670c9851cc4f03cdc34787cdb3ab",
+        "size": 1398138,
+        "url": "https://files.pythonhosted.org/packages/24/b3/718847349da7b25c8220ed86d85b89080af94740b2d87a59198104ae5c51/sentencepiece-0.2.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "package": "numpy",
+        "sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+        "size": 16597350,
+        "url": "https://files.pythonhosted.org/packages/c8/f6/07ec185b90ec9d7217a00eeeed7383b73d7e709dae2a9a021b051542a708/numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp314-macos-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp314-cp314-macosx_11_0_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "c59725e7cf2d1766c8449af9b1e369aeff1f0658360e72d7288b7e2ed5fd6582",
+        "size": 1810444,
+        "url": "https://files.pythonhosted.org/packages/16/60/c21499176d29a369de3b326a665d28b1093619fa8dccc2c99bd4ace7d499/ctranslate2-4.9.5-cp314-cp314-macosx_11_0_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp314-cp314-macosx_11_0_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "79bac5a251f23a7341e28fda9ce0d5319edf45328239ce037c0682936f137906",
+        "size": 1348056,
+        "url": "https://files.pythonhosted.org/packages/d1/18/823954c9c90e74eba09fb96752dc37a5555df00d69866cb9406d1725dc7e/sentencepiece-0.2.2-cp314-cp314-macosx_11_0_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp314-cp314-macosx_11_0_arm64.whl",
+        "package": "numpy",
+        "sha256": "052e8c42e0c49d2575621c158934920524f6c5da05a1d3b9bab5d8e259e045f0",
+        "size": 12264507,
+        "url": "https://files.pythonhosted.org/packages/57/d4/51233b1c1b13ecd796311216ae417796b88b0616cfd8a33ae4536330748a/numpy-2.3.5-cp314-cp314-macosx_11_0_arm64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp314-macos-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp314-cp314-macosx_11_0_x86_64.whl",
+        "package": "ctranslate2",
+        "sha256": "b0da7b853f33e6b0f9ca7404103263ee2d5114865be6fafed3650fec596691cd",
+        "size": 12797865,
+        "url": "https://files.pythonhosted.org/packages/43/da/52e0130e0013505036daddc51850e15268fcc3d42d6d61f85bd3a5cb4336/ctranslate2-4.9.5-cp314-cp314-macosx_11_0_x86_64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp314-cp314-macosx_10_15_x86_64.whl",
+        "package": "sentencepiece",
+        "sha256": "46ba07b543add034de0ff47ac5f907e9a06682f91d85121a972764628933be6b",
+        "size": 1442220,
+        "url": "https://files.pythonhosted.org/packages/52/0a/095d183b453b2a2e20b016829029c58eca90adc1c9911113e5d26fff45ed/sentencepiece-0.2.2-cp314-cp314-macosx_10_15_x86_64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp314-cp314-macosx_10_15_x86_64.whl",
+        "package": "numpy",
+        "sha256": "bf06bc2af43fa8d32d30fae16ad965663e966b1a3202ed407b84c989c3221e82",
+        "size": 16735706,
+        "url": "https://files.pythonhosted.org/packages/ba/97/1a914559c19e32d6b2e233cf9a6a114e67c856d35b1d6babca571a3e880f/numpy-2.3.5-cp314-cp314-macosx_10_15_x86_64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp314-windows-arm64": [
+      {
+        "file": "ctranslate2-4.9.5-cp314-cp314-win_arm64.whl",
+        "package": "ctranslate2",
+        "sha256": "1b3db4715769c3faaa33c71a1eb480d9ada50fefa1c97ad9326b00bc867436fa",
+        "size": 2594907,
+        "url": "https://files.pythonhosted.org/packages/36/b8/54195fa77886ad0b301575b66f8492e3e295ad1c3882e5591a796fd588d5/ctranslate2-4.9.5-cp314-cp314-win_arm64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp314-cp314-win_arm64.whl",
+        "package": "sentencepiece",
+        "sha256": "65d84ec36888de4a848eee5f910e67fbc79b064685ef1e10a502e14520ead9c9",
+        "size": 1294351,
+        "url": "https://files.pythonhosted.org/packages/d3/eb/22f89b6542aba400b0007cf0b1697cc3f99be8fb682fdb4c05eec450e33f/sentencepiece-0.2.2-cp314-cp314-win_arm64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp314-cp314-win_arm64.whl",
+        "package": "numpy",
+        "sha256": "aeffcab3d4b43712bb7a60b65f6044d444e75e563ff6180af8f98dd4b905dfd2",
+        "size": 10476651,
+        "url": "https://files.pythonhosted.org/packages/07/2b/29fd75ce45d22a39c61aad74f3d718e7ab67ccf839ca8b60866054eb15f8/numpy-2.3.5-cp314-cp314-win_arm64.whl",
+        "version": "2.3.5"
+      }
+    ],
+    "cp314-windows-x86_64": [
+      {
+        "file": "ctranslate2-4.9.5-cp314-cp314-win_amd64.whl",
+        "package": "ctranslate2",
+        "sha256": "63a8dad7a02731170338c978d9ec622af2260926a3b5e7463caaaf5e91629ea6",
+        "size": 24706666,
+        "url": "https://files.pythonhosted.org/packages/38/cc/5cc2c606472b5c490c8b8908b74e5cb5b34f6206e1b09ff644ca957283e0/ctranslate2-4.9.5-cp314-cp314-win_amd64.whl",
+        "version": "4.9.5"
+      },
+      {
+        "file": "sentencepiece-0.2.2-cp314-cp314-win_amd64.whl",
+        "package": "sentencepiece",
+        "sha256": "63250cfab8b80a1ef82a614eb2b3cadfec2c405f870cedc139d08e2f063eb708",
+        "size": 1356144,
+        "url": "https://files.pythonhosted.org/packages/33/fe/4906f12c458274edd96387e4baaad7c6f064a2b7c11a1cc2401c8a7bd483/sentencepiece-0.2.2-cp314-cp314-win_amd64.whl",
+        "version": "0.2.2"
+      },
+      {
+        "file": "numpy-2.3.5-cp314-cp314-win_amd64.whl",
+        "package": "numpy",
+        "sha256": "e6a0bc88393d65807d751a614207b7129a310ca4fe76a74e5c7da5fa5671417e",
+        "size": 12919388,
+        "url": "https://files.pythonhosted.org/packages/a3/2e/235b4d96619931192c91660805e5e49242389742a7a82c27665021db690c/numpy-2.3.5-cp314-cp314-win_amd64.whl",
+        "version": "2.3.5"
+      }
+    ]
+  },
+  "languages": [
+    "en",
+    "bn",
+    "es",
+    "hi",
+    "ur",
+    "ar",
+    "de",
+    "fr",
+    "ja",
+    "zh"
+  ],
+  "models": {
+    "ar_en": {
+      "file": "translate-ar_en-1_0.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "bc98cd4e27ca1cebfae9b7086b2ebc635e4dbed45e7cb5f0891cb7d22feacfad",
+      "size": 81869670,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-ar_en-1_0.argosmodel",
+      "version": "1.0"
+    },
+    "bn_en": {
+      "file": "translate-bn_en-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "1fdc080e676a930bae436b82bf856077191b1497c086d3d3d15cf63a7ad476fe",
+      "size": 70704005,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-bn_en-1_9.argosmodel",
+      "version": "1.9"
+    },
+    "de_en": {
+      "file": "translate-de_en-1_3.argosmodel",
+      "licence": "Not stated in the model package (Argos Translate package; see THIRD-PARTY-NOTICES.md)",
+      "sha256": "becc2b0011f8249fcb89be9ecb75ba0d876b1fab93c28ee6ff0420936897d637",
+      "size": 150512831,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-de_en-1_3.argosmodel",
+      "version": "1.3"
+    },
+    "en_ar": {
+      "file": "translate-en_ar-1_0.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "e2a6e84337f7ebbb55f9dc61dcba3a861c0d786ae5a46fa198fd8d6473f5c775",
+      "size": 88502631,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_ar-1_0.argosmodel",
+      "version": "1.0"
+    },
+    "en_bn": {
+      "file": "translate-en_bn-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "2b70f590df0170315323442816391552519b6f0d3aa6c2d1184b562a682465a7",
+      "size": 70958134,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_bn-1_9.argosmodel",
+      "version": "1.9"
+    },
+    "en_de": {
+      "file": "translate-en_de-1_3.argosmodel",
+      "licence": "Not stated in the model package (Argos Translate package; see THIRD-PARTY-NOTICES.md)",
+      "sha256": "6cd847f0c06c9c66013e6b0932e07fd54a6d90894659c02bf6c5247b72fb25b1",
+      "size": 150508297,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_de-1_3.argosmodel",
+      "version": "1.3"
+    },
+    "en_es": {
+      "file": "translate-en_es-1_0.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "d698d0ef87ad70d5d184b7fa6965905bf4368f09a2bb9ffb165a79bac96af0c4",
+      "size": 87503191,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_es-1_0.argosmodel",
+      "version": "1.0"
+    },
+    "en_fr": {
+      "file": "translate-en_fr-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "3a65ed83364f4e7b06e30f9dd823db1934899ed3ce839e63f46dc7b09dc797b4",
+      "size": 65472327,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_fr-1_9.argosmodel",
+      "version": "1.9"
+    },
+    "en_hi": {
+      "file": "translate-en_hi-1_1.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "60470a003a9c7339db8c060ed8eafc7cf999ba90dfa5dceebd8d0a4f75f1d3f0",
+      "size": 106752178,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_hi-1_1.argosmodel",
+      "version": "1.1"
+    },
+    "en_ja": {
+      "file": "translate-en_ja-1_1.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "16300cc4eaa85320520cabcf433b63d01be40ef6966251de72043a083408f716",
+      "size": 120470284,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_ja-1_1.argosmodel",
+      "version": "1.1"
+    },
+    "en_ur": {
+      "file": "translate-en_ur-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "5ca67bf37de95941e0eb8b6ad07db197023d13290ab5bd61851d3edc31f0a859",
+      "size": 69226461,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_ur-1_9.argosmodel",
+      "version": "1.9"
+    },
+    "en_zh": {
+      "file": "translate-en_zh-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab",
+      "size": 70743021,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-en_zh-1_9.argosmodel",
+      "version": "1.9"
+    },
+    "es_en": {
+      "file": "translate-es_en-1_0.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "1b963aa0e0cb6e5ce874f0aa1a1949a19bc4d762e833532239a8834340f6b378",
+      "size": 87381097,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-es_en-1_0.argosmodel",
+      "version": "1.0"
+    },
+    "fr_en": {
+      "file": "translate-fr_en-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "3b3052fee6bb1e8e8e632a26a723eb2a2c7710dfe73ba61ffd9b83e85d4f14c1",
+      "size": 66585033,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-fr_en-1_9.argosmodel",
+      "version": "1.9"
+    },
+    "hi_en": {
+      "file": "translate-hi_en-1_1.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "f99eadf297073c0f5a320df5d634ebb73e9ab0b819404edf7bd0a0daf6b1ce43",
+      "size": 102381771,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-hi_en-1_1.argosmodel",
+      "version": "1.1"
+    },
+    "ja_en": {
+      "file": "translate-ja_en-1_1.argosmodel",
+      "licence": "MIT/CC0 (Argos Translate model; training corpora in its README)",
+      "sha256": "623e3477959a815eb0a5ef53e09079ae8f1f9d3bbcd230473baf28c03fb83335",
+      "size": 117155716,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-ja_en-1_1.argosmodel",
+      "version": "1.1"
+    },
+    "ur_en": {
+      "file": "translate-ur_en-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "0d722bb7c4686a58ad1361202b192294cb939518d6f851741e68b36bb2e56d73",
+      "size": 69679858,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-ur_en-1_9.argosmodel",
+      "version": "1.9"
+    },
+    "zh_en": {
+      "file": "translate-zh_en-1_9.argosmodel",
+      "licence": "CC BY 4.0 (OPUS-MT model, packaged by Argos Translate)",
+      "sha256": "62e7af5a3a48b530e47b7b3e5c78c2de79073ecd815750d2bf3ab35b4a67da2d",
+      "size": 74481402,
+      "targetPrefix": "",
+      "url": "https://argos-net.com/v1/translate-zh_en-1_9.argosmodel",
+      "version": "1.9"
+    }
+  }
+}
