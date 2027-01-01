@@ -1,31 +1,264 @@
 {
-    "apiVersion": 1,
-    "author": "Palash",
-    "entry": {
-        "file": "main.py",
-        "type": "python"
-    },
-    "help": "Translate words and subtitle lines on this computer, without internet. Setup downloads about 160-190 MB once (English and Bengali); other languages download when first used.",
-    "homepage": "https://github.com/profile-palash/langplayer-plugin-translate-offline",
-    "hosts": [],
-    "id": "translate-offline",
-    "languages": [
+  "aliases": [],
+  "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
+  "author": "Palash",
+  "capabilities": [
+    "translate",
+    "model-catalogue",
+    "offline"
+  ],
+  "category": "Translation",
+  "entry": {
+    "file": "main.py",
+    "type": "python"
+  },
+  "help": "Translate words and subtitle lines on this computer, without internet. Setup downloads about 160-190 MB once (English and Bengali); other languages download when first used.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-translate-offline",
+  "hosts": [],
+  "id": "translate-offline",
+  "languagePairs": [
+    [
+      "ar",
+      "en"
+    ],
+    [
+      "bn",
+      "en"
+    ],
+    [
+      "de",
+      "en"
+    ],
+    [
+      "en",
+      "ar"
+    ],
+    [
+      "en",
+      "bn"
+    ],
+    [
+      "en",
+      "de"
+    ],
+    [
+      "en",
+      "es"
+    ],
+    [
+      "en",
+      "fr"
+    ],
+    [
+      "en",
+      "hi"
+    ],
+    [
+      "en",
+      "ja"
+    ],
+    [
+      "en",
+      "ur"
+    ],
+    [
+      "en",
+      "zh"
+    ],
+    [
+      "es",
+      "en"
+    ],
+    [
+      "fr",
+      "en"
+    ],
+    [
+      "hi",
+      "en"
+    ],
+    [
+      "ja",
+      "en"
+    ],
+    [
+      "ur",
+      "en"
+    ],
+    [
+      "zh",
+      "en"
+    ]
+  ],
+  "languages": [
+    "en",
+    "bn",
+    "es",
+    "hi",
+    "ur",
+    "ar",
+    "de",
+    "fr",
+    "ja",
+    "zh"
+  ],
+  "manifestVersion": 2,
+  "modelCatalogue": {
+    "defaultPairs": [
+      [
         "en",
+        "bn"
+      ],
+      [
         "bn",
-        "es",
-        "hi",
-        "ur",
-        "ar",
-        "de",
-        "fr",
-        "ja",
-        "zh"
+        "en"
+      ]
     ],
-    "name": "Offline translation",
-    "permissions": [
-        "network"
-    ],
-    "type": "translate",
-    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate-offline/main/latest.json",
-    "version": "1.0.0"
+    "file": "models.json",
+    "formatVersion": 1,
+    "kind": "translation-models",
+    "models": [
+      {
+        "id": "ar_en",
+        "pair": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "id": "bn_en",
+        "pair": [
+          "bn",
+          "en"
+        ]
+      },
+      {
+        "id": "de_en",
+        "pair": [
+          "de",
+          "en"
+        ]
+      },
+      {
+        "id": "en_ar",
+        "pair": [
+          "en",
+          "ar"
+        ]
+      },
+      {
+        "id": "en_bn",
+        "pair": [
+          "en",
+          "bn"
+        ]
+      },
+      {
+        "id": "en_de",
+        "pair": [
+          "en",
+          "de"
+        ]
+      },
+      {
+        "id": "en_es",
+        "pair": [
+          "en",
+          "es"
+        ]
+      },
+      {
+        "id": "en_fr",
+        "pair": [
+          "en",
+          "fr"
+        ]
+      },
+      {
+        "id": "en_hi",
+        "pair": [
+          "en",
+          "hi"
+        ]
+      },
+      {
+        "id": "en_ja",
+        "pair": [
+          "en",
+          "ja"
+        ]
+      },
+      {
+        "id": "en_ur",
+        "pair": [
+          "en",
+          "ur"
+        ]
+      },
+      {
+        "id": "en_zh",
+        "pair": [
+          "en",
+          "zh"
+        ]
+      },
+      {
+        "id": "es_en",
+        "pair": [
+          "es",
+          "en"
+        ]
+      },
+      {
+        "id": "fr_en",
+        "pair": [
+          "fr",
+          "en"
+        ]
+      },
+      {
+        "id": "hi_en",
+        "pair": [
+          "hi",
+          "en"
+        ]
+      },
+      {
+        "id": "ja_en",
+        "pair": [
+          "ja",
+          "en"
+        ]
+      },
+      {
+        "id": "ur_en",
+        "pair": [
+          "ur",
+          "en"
+        ]
+      },
+      {
+        "id": "zh_en",
+        "pair": [
+          "zh",
+          "en"
+        ]
+      }
+    ]
+  },
+  "name": "Offline translation",
+  "permissions": [
+    "network"
+  ],
+  "replaces": [],
+  "settings": [],
+  "settingsSchemaVersion": 2,
+  "setup": true,
+  "type": "translate",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-translate-offline/main/latest.json",
+  "version": "1.0.1"
 }
