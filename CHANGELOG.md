@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 - 2027-01-02
+
+- Plain wording: the add-on name and messages now say "works without
+  internet" instead of "offline". No behaviour change.
+
 ## 1.0.1 - 2027-01-01
 
 - Manifest-only update for LangPlayer's pluggable add-on core: this
