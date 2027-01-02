@@ -250,7 +250,7 @@
       }
     ]
   },
-  "name": "Offline translation",
+  "name": "Translation (works without internet)",
   "permissions": [
     "network"
   ],

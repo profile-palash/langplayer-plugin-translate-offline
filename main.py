@@ -57,17 +57,17 @@ LOCK_STALE_SECONDS = 15 * 60
 ALLOWED_HOSTS = ("files.pythonhosted.org", "argos-net.com")
 
 SETUP_MESSAGE = (
-    "Could not set up offline translation. "
+    "Could not set up translation without internet. "
     "Check your internet connection and try again."
 )
-UNSUPPORTED_MESSAGE = "Offline translation does not work on this computer yet."
-TRANSLATE_MESSAGE = "Could not translate that offline right now."
+UNSUPPORTED_MESSAGE = "Translation without internet does not work on this computer yet."
+TRANSLATE_MESSAGE = "Could not translate that without internet right now."
 NOT_DOWNLOADED_MESSAGE = (
     "That language is not downloaded yet. Connect to the internet once "
-    "to download it, then it works offline."
+    "to download it, then it works without internet."
 )
 UNSUPPORTED_LANGUAGE_MESSAGE = (
-    "Offline translation does not cover that language yet."
+    "Translation without internet does not cover that language yet."
 )
 
 
@@ -209,7 +209,7 @@ def download(url, destination, size, sha256, opener=None):
                 pass
             raise PluginError(
                 "There is not enough space on this computer "
-                "for offline translation."
+                "for translation without internet."
             )
         raise
     return destination
@@ -238,7 +238,7 @@ def _install_lock(data_dir, wait_seconds):
                     pass
             if time.monotonic() > deadline:
                 raise PluginError(
-                    "Offline translation is still setting up. "
+                    "Translation without internet is still setting up. "
                     "Please try again in a moment."
                 )
             time.sleep(0.25)
